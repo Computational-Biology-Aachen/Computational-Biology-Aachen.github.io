@@ -1,5 +1,69 @@
 [
   {
+    "title": "Can we infer mechanisms governing PMF generation and partitioning from existing experimental data? A model-based identifiability analysis",
+    "date": "2026-11-25",
+    "doi": "https://doi.org/10.64898/2026.11.23.767962",
+    "authors": ["Josha Ebeling", "Anna Matuszyńska"],
+    "preprint": true
+  },
+  {
+    "title": "The Proton-Motive Force in Photosynthesis: Molecular Mechanisms, Regulation, and Emerging Concepts",
+    "date": "2026-11-25",
+    "doi": "https://doi.org/10.5281/zenodo.24526430",
+    "authors": [
+      "Anna Matuszyńska",
+      "Felix E. Buchert",
+      "Jens Appel",
+      "Ute Armbruster",
+      "Annika Brünje",
+      "Karin B. Busch",
+      "Benjamin D. Engel",
+      "Iris Finkemeier",
+      "David Kramer",
+      "Hans‐Henning Kunz",
+      "Genji Kurisu",
+      "Lando Lebok",
+      "Quang Huy Nguyen",
+      "Marc M. Nowaczyk",
+      "Shin‐Ichiro Ozawa",
+      "Jan M. Schuller",
+      "Markus Schwarzländer",
+      "Yuichiro Takahashi",
+      "Wojciech Wietrzyñski",
+      "Karen Zinzius",
+      "Michael Hippler"
+    ],
+    "preprint": true
+  },
+  {
+    "title": "Na + /H + antiport across the thylakoid membrane is functionally conserved in the Chloroplastida Arabidopsis",
+    "date": "2026-11-24",
+    "doi": "https://doi.org/10.64898/2026.11.22.768382",
+    "authors": [
+      "Eduard Windenbach",
+      "Pedro Barreto",
+      "Josha Ebeling",
+      "Quang Huy Nguyen",
+      "Geoffry A. Davis",
+      "Deserah D. Strand",
+      "Charlotte Seydel",
+      "Benjamin Brandt",
+      "Bettina Bölter",
+      "Susanne Mühlbauer",
+      "Lorenz Josef Holzner",
+      "Beata Szulc",
+      "Andreas Klingl",
+      "Serena Schwenkert",
+      "Heinrich Jung",
+      "Ute Krämer",
+      "Markus Schwarzländer",
+      "Anna Matuszyńska",
+      "Ute Armbruster",
+      "Hans‐Henning Kunz"
+    ],
+    "preprint": true
+  },
+  {
     "title": "Mesoscale thylakoid organization modulates plastoquinol delivery to Cyt b6f in simulated cyanobacterial membranes",
     "date": "2026-11-18",
     "doi": "https://doi.org/10.1016/j.bbabio.2026.149933",
@@ -15,7 +79,7 @@
   },
   {
     "title": "Experimental and computational analyses of KEA3-dependent photosynthetic responses uncover species-specific molecular variation",
-    "date": "2026-10-21",
+    "date": "2026-10-14",
     "doi": "https://doi.org/10.64898/2026.10.13.758443",
     "authors": [
       "Thekla von Bismarck",
@@ -24,9 +88,9 @@
       "Linnéa Strandberg",
       "Moritz Krämer",
       "Julia Damen",
-      "Hans-Henning Kunz",
+      "Hans‐Henning Kunz",
       "Peter Jahns",
-      "Karin Köhl",
+      "Karin I. Köhl",
       "Anna Matuszyńska",
       "Ute Armbruster"
     ],
