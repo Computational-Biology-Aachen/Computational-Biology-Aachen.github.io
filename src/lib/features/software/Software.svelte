@@ -1,10 +1,10 @@
 <script lang="ts">
-  import Seo from "#lib/site/Seo.svelte";
   import absorpigImg from "#lib/assets/absorpig-logo.png";
   import cpblRwthImg from "#lib/assets/cpbl-rwth-logo.svg";
   import greenslothImg from "#lib/assets/greensloth-logo.svg";
   import mxlbricksImg from "#lib/assets/mxlbricks-logo.png";
   import mxlpyImg from "#lib/assets/mxlpy-logo.png";
+  import Seo from "#lib/site/Seo.svelte";
   import {
     CardSoftware,
     H1,
@@ -42,27 +42,14 @@
   </CardSoftware>
 
   <CardSoftware
-    title="MxlBricks"
-    github="https://github.com/Computational-Biology-Aachen/mxl-bricks"
-    img={mxlbricksImg}
-  >
-    <Text>
-      mxlbricks is a library built on top of <Link
-        href="https://github.com/Computational-Biology-Aachen/MxlPy">MxlPy</Link
-      > to enable quick building of mechanistic learning models by using re-usable
-      reaction bricks.
-    </Text>
-  </CardSoftware>
-
-  <CardSoftware
     title="GreenSloth"
     href="https://greensloth.rwth-aachen.de/"
     img={greenslothImg}
   >
-    <Text
-      >Interactive database of photosynthesis models to help you decide which
-      model is best suited for your needs.</Text
-    >
+    <Text>
+      Interactive database of photosynthesis models to help you decide which
+      model is best suited for your needs.
+    </Text>
   </CardSoftware>
 
   <CardSoftware
@@ -77,14 +64,53 @@
   </CardSoftware>
 
   <CardSoftware
+    title="MxlWeb"
+    github="https://github.com/Computational-Biology-Aachen/mxl-web"
+    href="https://cpbl.rwth-aachen.de/mxl-web/"
+  >
+    <Text>
+      Browser-side ODE model explorer - All compute is client-side — no server
+      required.
+    </Text>
+  </CardSoftware>
+
+  <CardSoftware
+    title="MxlModels"
+    github="https://github.com/Computational-Biology-Aachen/mxl-models"
+  >
+    <Text>
+      mxl-models is a library of reference mechanistic models built top of <Link
+        href="https://github.com/Computational-Biology-Aachen/MxlPy"
+      >
+        MxlPy
+      </Link>.
+    </Text>
+  </CardSoftware>
+
+  <CardSoftware
+    title="MxlBricks"
+    github="https://github.com/Computational-Biology-Aachen/mxl-bricks"
+    img={mxlbricksImg}
+  >
+    <Text>
+      mxlbricks is a library built on top of <Link
+        href="https://github.com/Computational-Biology-Aachen/MxlPy"
+      >
+        MxlPy
+      </Link> to enable quick building of mechanistic learning models by using re-usable
+      reaction bricks.
+    </Text>
+  </CardSoftware>
+
+  <CardSoftware
     title="absorpig"
     github="https://github.com/Computational-Biology-Aachen/absorpig"
     img={absorpigImg}
   >
-    <Text
-      >Extract pigment composition of measured absorption spectra of
-      photosynthetic organisms.</Text
-    >
+    <Text>
+      Extract pigment composition of measured absorption spectra of
+      photosynthetic organisms.
+    </Text>
   </CardSoftware>
 
   <CardSoftware
