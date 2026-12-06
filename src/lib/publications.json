@@ -1,5 +1,31 @@
 [
   {
+    "title": "Disentangling the sucrose metabolism of the corn smut Ustilago maydis reveals unexpected complexity",
+    "date": "2026-12-01",
+    "doi": "https://doi.org/10.60534/jr0cf-pk409",
+    "authors": [
+      "Tom Berwanger",
+      "Ali Khoshouei",
+      "Heba Yehia",
+      "Lesley Plücker",
+      "Joana Hasenklever",
+      "Tanvir Hassan",
+      "Anna Matuszyńska",
+      "Jörg Kämper",
+      "Khaled Selim",
+      "Florian Altegoer",
+      "Kerstin Schipper"
+    ],
+    "preprint": false
+  },
+  {
+    "title": "When everyone can build a model: mechanistic inference in the age of AI",
+    "date": "2026-11-30",
+    "doi": "https://doi.org/10.3389/fsysb.2026.2025811",
+    "authors": ["Marvin van Aalst", "Adèle H. Ribeiro", "Anna Matuszyńska"],
+    "preprint": false
+  },
+  {
     "title": "Can we infer mechanisms governing PMF generation and partitioning from existing experimental data? A model-based identifiability analysis",
     "date": "2026-11-25",
     "doi": "https://doi.org/10.64898/2026.11.23.767962",
@@ -69,13 +95,6 @@
     "doi": "https://doi.org/10.1016/j.bbabio.2026.149933",
     "authors": ["Tim Nies", "Anna Matuszyńska"],
     "preprint": false
-  },
-  {
-    "title": "When Everyone Can Build a Model: Mechanistic Inference in the Age of AI",
-    "date": "2026-10-30",
-    "doi": "https://doi.org/10.48550/arxiv.2610.41454",
-    "authors": ["Marvin van Aalst", "Adèle H. Ribeiro", "Anna Matuszyńska"],
-    "preprint": true
   },
   {
     "title": "Experimental and computational analyses of KEA3-dependent photosynthetic responses uncover species-specific molecular variation",
@@ -320,24 +339,6 @@
     "preprint": false
   },
   {
-    "title": "Disentangling the sucrose metabolism of the corn smut Ustilago maydis reveals unexpected complexity",
-    "date": "2026-06-11",
-    "doi": "https://doi.org/10.64898/2026.06.11.731450",
-    "authors": [
-      "Tom Berwanger",
-      "Ali Khoshouei",
-      "Heba Yehia",
-      "Joana Charlot Hasenklever",
-      "Tanvir Hassan",
-      "Anna Matuszyńska",
-      "Jörg Kämper",
-      "Khaled A. Selim",
-      "Florian Altegoer",
-      "Kerstin Schipper"
-    ],
-    "preprint": true
-  },
-  {
     "title": "Window-integrated photobioreactors: a proof-of-concept for green building retrofitting",
     "date": "2026-05-19",
     "doi": "https://doi.org/10.3389/fbuil.2026.1818560",
@@ -397,7 +398,7 @@
       "Romain Avellan",
       "Sander H. J. Smits",
       "Michael H. Bott",
-      "Akos Kovacs",
+      "Ákos T. Kovács",
       "Philipp Westhoff",
       "Anna Matuszyńska",
       "Dietrich Kohlheyer",
@@ -475,6 +476,23 @@
     "title": "Assembly and Quantification of Co-Cultures Combining Heterotrophic Yeast with Phototrophic Sugar-Secreting Cyanobacteria",
     "date": "2024-12-27",
     "doi": "https://doi.org/10.3791/67311",
+    "authors": [
+      "Dennis Hasenklever",
+      "Joana Charlot Pohlentz",
+      "Tom Berwanger",
+      "Emmanuel J. Kokarakis",
+      "Tanvir Hassan",
+      "Kerstin Schipper",
+      "Anna Matuszyńska",
+      "Ilka Maria IM Axmann",
+      "Daniel C. Ducat"
+    ],
+    "preprint": false
+  },
+  {
+    "title": "JoVE Video Dataset",
+    "date": "2024-12-27",
+    "doi": "https://doi.org/10.3791/67311-v",
     "authors": [
       "Dennis Hasenklever",
       "Joana Charlot Pohlentz",
