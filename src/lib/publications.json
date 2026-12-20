@@ -4,7 +4,7 @@
     "date": "2026-12-11",
     "doi": "https://doi.org/10.1093/jxb/erag626",
     "authors": [
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Olakunle Sansa",
       "Femi James Adekoya",
       "Olusegun Olaitan Akinyemi",
@@ -58,7 +58,7 @@
       "Lesley Plücker",
       "Joana Hasenklever",
       "Tanvir Hassan",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Jörg Kämper",
       "Khaled Selim",
       "Florian Altegoer",
@@ -70,14 +70,18 @@
     "title": "When everyone can build a model: mechanistic inference in the age of AI",
     "date": "2026-11-30",
     "doi": "https://doi.org/10.3389/fsysb.2026.2025811",
-    "authors": ["Marvin van Aalst", "Adèle H. Ribeiro", "Anna Matuszyńska"],
+    "authors": [
+      "Marvin van Aalst",
+      "Adèle H. Ribeiro",
+      "Anna Barbara Matuszyńska"
+    ],
     "preprint": false
   },
   {
     "title": "Can we infer mechanisms governing PMF generation and partitioning from existing experimental data? A model-based identifiability analysis",
     "date": "2026-11-25",
     "doi": "https://doi.org/10.64898/2026.11.23.767962",
-    "authors": ["Josha Ebeling", "Anna Matuszyńska"],
+    "authors": ["Josha Ebeling", "Anna Barbara Matuszyńska"],
     "preprint": true
   },
   {
@@ -85,7 +89,7 @@
     "date": "2026-11-25",
     "doi": "https://doi.org/10.5281/zenodo.24526430",
     "authors": [
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Felix E. Buchert",
       "Jens Appel",
       "Ute Armbruster",
@@ -100,7 +104,7 @@
       "Quang Huy Nguyen",
       "Marc M. Nowaczyk",
       "Shin‐Ichiro Ozawa",
-      "Jan M. Schuller",
+      "Jan Michael Schuller",
       "Markus Schwarzländer",
       "Yuichiro Takahashi",
       "Wojciech Wietrzyñski",
@@ -131,7 +135,7 @@
       "Heinrich Jung",
       "Ute Krämer",
       "Markus Schwarzländer",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Ute Armbruster",
       "Hans‐Henning Kunz"
     ],
@@ -141,7 +145,7 @@
     "title": "Mesoscale thylakoid organization modulates plastoquinol delivery to Cyt b6f in simulated cyanobacterial membranes",
     "date": "2026-11-18",
     "doi": "https://doi.org/10.1016/j.bbabio.2026.149933",
-    "authors": ["Tim Nies", "Anna Matuszyńska"],
+    "authors": ["Tim Nies", "Anna Barbara Matuszyńska"],
     "preprint": false
   },
   {
@@ -158,7 +162,7 @@
       "Hans‐Henning Kunz",
       "Peter Jahns",
       "Karin I. Köhl",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Ute Armbruster"
     ],
     "preprint": true
@@ -196,7 +200,7 @@
       "Zahra Lakdawala",
       "Hannah Lanzrath",
       "Camilla Lüttgens",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Matthias Meinke",
       "Abigail Morrison",
       "William S. Moses",
@@ -224,7 +228,7 @@
     "authors": [
       "John M. Hancock",
       "Mihail Anton",
-      "Frank Bergmann",
+      "Frank T. Bergmann",
       "Irina Balaur",
       "Carissa Bleker",
       "Thomas C. Collin",
@@ -234,7 +238,7 @@
       "Gavin Farrell",
       "Martina Kutmon",
       "Vítor A. P. Martins dos Santos",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Sébastien Moretti",
       "Sara Morsy",
       "Anna Niarakis",
@@ -260,7 +264,7 @@
       "Tobias Pfennig",
       "Faraimunashe Chirove",
       "Marilyn Ronoh",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": false
   },
@@ -276,7 +280,7 @@
       "Sofie Jennings",
       "Marvin van Aalst",
       "Joost Thomas van Dongen",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Lisa Fürtauer"
     ],
     "preprint": true
@@ -289,7 +293,7 @@
       "Tanvir Hassan",
       "Shalu Dwivedi",
       "Stefan Schuster",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": false
   },
@@ -306,7 +310,7 @@
       "Maja Strauch",
       "El-Hadji Malick Cisse",
       "Tanvir Hassan",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": true
   },
@@ -321,7 +325,11 @@
     "title": "Fluorescence as an inverse problem: Diagnosing PETC–CBB limitations in dynamic environments",
     "date": "2026-07-09",
     "doi": "https://doi.org/10.1016/j.molp.2026.07.006",
-    "authors": ["Tim Nies", "El-Hadji Malick Cisse", "Anna Matuszyńska"],
+    "authors": [
+      "Tim Nies",
+      "El-Hadji Malick Cisse",
+      "Anna Barbara Matuszyńska"
+    ],
     "preprint": false
   },
   {
@@ -334,7 +342,7 @@
       "Tanvir Hassan",
       "William Gaultier",
       "David Colliaux",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": false
   },
@@ -347,7 +355,7 @@
       "Tim Nies",
       "Lisa Fürtauer",
       "Lars Lauterbach",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": false
   },
@@ -361,7 +369,7 @@
       "Tanvir Hassan",
       "William Gaultier",
       "David Colliaux",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": false
   },
@@ -373,7 +381,7 @@
       "Tomáš Zavřel",
       "Anne-Christin Pohland",
       "Tobias Pfennig",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Szilvia Z. Tóth",
       "Gábor Bernát",
       "Jan Červený"
@@ -385,7 +393,7 @@
     "date": "2026-01-01",
     "doi": "https://doi.org/10.1093/ismejo/wrag247",
     "authors": [
-      "A. Krüger",
+      "Aileen Krüger",
       "Sanga Paik",
       "Michelle Bund",
       "Matthias Pesch",
@@ -400,7 +408,7 @@
       "Michael H. Bott",
       "Ákos T. Kovács",
       "Philipp Westhoff",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Dietrich Kohlheyer",
       "Thomas Drepper",
       "Julia Frunzke"
@@ -483,7 +491,7 @@
       "Emmanuel J. Kokarakis",
       "Tanvir Hassan",
       "Kerstin Schipper",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Ilka Maria IM Axmann",
       "Daniel C. Ducat"
     ],
@@ -500,7 +508,7 @@
       "Emmanuel J. Kokarakis",
       "Tanvir Hassan",
       "Kerstin Schipper",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Ilka Maria IM Axmann",
       "Daniel C. Ducat"
     ],
@@ -514,7 +522,7 @@
       "Marvin van Aalst",
       "Tim Nies",
       "Tobias Pfennig",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": false
   },
@@ -530,7 +538,7 @@
       "Oliver Ebenhöh",
       "Jan Červený",
       "Gábor Bernát",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": false
   },
@@ -544,7 +552,7 @@
       "Elouën Corvest",
       "Marvin van Aalst",
       "Lisa Fürtauer",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": false
   },
@@ -610,7 +618,7 @@
       "Carl Haag",
       "Patrick Petzsch",
       "Karl Köhrer",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Kathi Zarnack",
       "Michael Feldbrügge"
     ],
@@ -626,7 +634,7 @@
       "Alejandro Brand",
       "Oliver Ebenhöh",
       "Alain F. Tissier",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": false
   },
@@ -647,7 +655,11 @@
     "title": "High dimensional data-driven study on the impact of genetic variations on plant secondary metabolism",
     "date": "2023-01-01",
     "doi": "https://doi.org/10.13140/rg.2.2.30961.03680",
-    "authors": ["Chloé Aujoulat", "Wolfgang Wiechert", "Anna Matuszyńska"],
+    "authors": [
+      "Chloé Aujoulat",
+      "Wolfgang Wiechert",
+      "Anna Barbara Matuszyńska"
+    ],
     "preprint": false
   },
   {
@@ -655,7 +667,7 @@
     "date": "2022-03-23",
     "doi": "https://doi.org/10.26434/chemrxiv-2022-r78kg",
     "authors": [
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Oliver Ebenhöh",
       "Matias Daniel Zurbriggen",
       "Daniel C. Ducat",
@@ -671,7 +683,7 @@
       "Claire Seydoux",
       "Mattia Storti",
       "Vasco Giovagnetti",
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Erika Guglielmino",
       "Xue Zhao",
       "Cécile Giustini",
@@ -691,7 +703,7 @@
     "title": "Graph theory as a driver for multi-omic mechanistic model construction applied to Tomato Glandular Trichomes",
     "date": "2022-01-01",
     "doi": "https://doi.org/10.13140/rg.2.2.36413.63208",
-    "authors": ["Chloé Aujoulat", "Anna Matuszyńska"],
+    "authors": ["Chloé Aujoulat", "Anna Barbara Matuszyńska"],
     "preprint": false
   },
   {
@@ -705,7 +717,7 @@
       "Brandon Hank",
       "Büsra Demirtas",
       "Oliver Ebenhöh",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": false
   },
@@ -718,7 +730,7 @@
       "Yuxi Niu",
       "Oliver Ebenhöh",
       "Shizue Matsubara",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": true
   },
@@ -726,7 +738,11 @@
     "title": "Constructing and analysing dynamic models with modelbase v1.2.3: a software update",
     "date": "2021-04-20",
     "doi": "https://doi.org/10.1186/s12859-021-04122-7",
-    "authors": ["Marvin van Aalst", "Oliver Ebenhöh", "Anna Matuszyńska"],
+    "authors": [
+      "Marvin van Aalst",
+      "Oliver Ebenhöh",
+      "Anna Barbara Matuszyńska"
+    ],
     "preprint": false
   },
   {
@@ -740,7 +756,7 @@
     "title": "Balancing energy supply during photosynthesis – a theoretical perspective",
     "date": "2019-03-25",
     "doi": "https://doi.org/10.1111/ppl.12962",
-    "authors": ["Anna Matuszyńska", "Nima P. Saadat", "Oliver Ebenhöh"],
+    "authors": ["Anna Barbara Matuszyńska", "Nima P. Saadat", "Oliver Ebenhöh"],
     "preprint": false
   },
   {
@@ -759,7 +775,7 @@
       "Marvin van Aalst",
       "Nima P. Saadat",
       "Tim Nies",
-      "Anna Matuszyńska"
+      "Anna Barbara Matuszyńska"
     ],
     "preprint": false
   },
@@ -814,7 +830,7 @@
     "date": "2016-09-13",
     "doi": "https://doi.org/10.1016/j.bbabio.2016.09.003",
     "authors": [
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Somayyeh Heidari",
       "Peter Jahns",
       "Oliver Ebenhöh"
@@ -826,7 +842,7 @@
     "date": "2016-07-26",
     "doi": "https://doi.org/10.1016/j.algal.2016.07.013",
     "authors": [
-      "Anna Matuszyńska",
+      "Anna Barbara Matuszyńska",
       "Martina Angeleri",
       "Anthony S. Riseley",
       "Erick Miguel Ramos‐Martinez",
