@@ -7,6 +7,7 @@ export function GET() {
 Allow: /
 
 Sitemap: ${absoluteUrl("/sitemap.xml")}
+Sitemap: ${absoluteUrl("/MxlPy/latest/sitemap.xml")}
 `;
   return new Response(body, { headers: { "Content-Type": "text/plain" } });
 }
